@@ -33,7 +33,7 @@ things, evaluate the quality of the service provided
 
 ### :fire: My Stats :
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Elizaveta-Shapovalova&theme=aura)
+[![Activity Graph](https://workers.dev)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Elizaveta-Shapovalova&layout=compact&theme=nightowl)](https://github.com/anuraghazra/github-readme-stats)
