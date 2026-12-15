@@ -33,7 +33,6 @@ things, evaluate the quality of the service provided
 
 ### :fire: My Stats :
 
-[![Activity Graph](https://workers.dev)](https://github.com/Ashutosh00710/github-readme-activity-graph)
-
+[![Elizaveta-Shapovalova's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Elizaveta-Shapovalova&theme=tokyo-night&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Elizaveta-Shapovalova&layout=compact&theme=nightowl)](https://github.com/anuraghazra/github-readme-stats)
